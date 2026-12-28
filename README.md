@@ -17,6 +17,12 @@ An open-source operating review for revenue teams from [Useful in Practice by St
 
 ![Slippage scenario](docs/screenshots/scenario.png)
 
+## Release checks
+
+The [GitHub Actions workflow](https://github.com/stephenstilwell/gtm-revenue-intelligence/actions/workflows/ci.yml) and Vercel build run the same Python and Chromium checks. A successful build validates the sample CSV against a private loopback server. The HubSpot tests use fixtures. Verify your account's stage IDs, currency and property permissions before a live import.
+
+[Download the deployed source archive](https://gtm-revenue-intelligence.vercel.app/source.zip) for a self-contained copy including generated assets, screenshots and the npm lockfile.
+
 ## Local use
 
 The source archive includes the demo assets. A Python 3.12 installation with SQLite is sufficient. Run these commands at the extracted project root.
