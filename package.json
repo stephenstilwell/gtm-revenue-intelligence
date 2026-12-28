@@ -1,0 +1,12 @@
+{
+  "name": "gtm-revenue-intelligence",
+  "private": true,
+  "scripts": {
+    "build": "python3 -m engine.build && python3 -m unittest discover -s tests && node --check public/app.js && node --check public/charts.js && node check.mjs && python3 package.py"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "131.0.1",
+    "playwright-core": "1.49.1",
+    "@fontsource-variable/inter": "5.2.5"
+  }
+}

@@ -1,0 +1,5 @@
+id,account,owner,segment,stage,status,amount,probability,closeDate,createdDate,idleDays,nextStep,channel
+1001,Aster Financial,Lee,Enterprise,Negotiation,won,70500,1,2026-11-07,2026-06-03,11,,Partners
+1002,Pine Systems,Lee,Mid-market,Proposal,open,82000,0.5,2026-11-25,2026-10-09,19,,Paid search
+1003,Nova Data,Morgan,Enterprise,Negotiation,open,92000,0.75,2026-12-11,2026-09-21,2,Confirm procurement date,Product
+1004,Granite Systems,Morgan,SMB,Discovery,lost,8500,0,2026-11-12,2026-10-10,6,,Organic
