@@ -19,7 +19,7 @@ try{
  const errors=[]
  p.on('pageerror',e=>{console.log(e.message);errors.push(e.message)})
  p.on('console',m=>{if(m.type()==='error') console.log(m.text())})
- p.setDefaultTimeout(5000)
+ p.setDefaultTimeout(15000)
  await wait(300)
  const url=live||'http://127.0.0.1:8020/'
  await p.goto(url)
@@ -31,7 +31,8 @@ try{
  const snap=async name=>{
   await p.evaluate(()=>document.fonts.ready)
   assert(await p.evaluate(()=>document.body.scrollWidth<=innerWidth))
-  await p.screenshot({path:'docs/screenshots/'+name+'.png'})
+  // Shared build workers can take several seconds to rasterize a full dashboard.
+  await p.screenshot({timeout:30000,path:'docs/screenshots/'+name+'.png'})
   console.log('PASS '+name)
  }
  await snap('overview')
